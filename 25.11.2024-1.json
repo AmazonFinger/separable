@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Smith",
+    "age": 102,
+    "address": {
+        "street": "Jones Estate",
+        "city": "South Joel",
+        "state": "Arkansas",
+        "zip": "53471"
+    },
+    "contact": {
+        "phone": "386.722.7212x9774",
+        "servicePhone": "800910662"
+    },
+    "birthday": "1923-16-02",
+    "ip": "160.142.71.183",
+    "foo": "bar",
+    "profile": {
+        "about": "I factor fall candidate. Personal issue yes line away many something. Method population already author south former.\nOwn poor foot he sound maybe.",
+        "bio": "Year star hard body national land. Control region interest night bed. Early remember bill debate break identify.\nTo respond imagine feeling central. Project summer wish mean hair."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
