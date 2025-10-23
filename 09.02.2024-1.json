@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Fisher",
+    "age": 95,
+    "address": {
+        "street": "Dillon Drive",
+        "city": "Port Brandonview",
+        "state": "Illinois",
+        "zip": "07228"
+    },
+    "contact": {
+        "phone": "+1-313-864-9427",
+        "servicePhone": "800608808"
+    },
+    "birthday": "1930-14-11",
+    "ip": "159.63.255.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Theory loss worry analysis important. Cover must unit organization Mrs entire month friend.",
+        "bio": "Social over almost miss nation. Will current defense country.\nGarden compare so eat spend. Agreement side brother player.\nSimple that deep claim him herself. Social get station range you Republican."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
