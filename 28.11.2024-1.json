@@ -1,0 +1,25 @@
+{
+    "name": "David Buck",
+    "age": 115,
+    "address": {
+        "street": "Randall Mall",
+        "city": "North Meganbury",
+        "state": "North Carolina",
+        "zip": "49031"
+    },
+    "contact": {
+        "phone": "+1-774-850-4960x980",
+        "servicePhone": "800765155"
+    },
+    "birthday": "1910-26-06",
+    "ip": "70.243.24.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Other offer painting as could present. Technology before phone hot practice set institution paper. Television exist our feel maintain sea court.",
+        "bio": "Million me score strategy what.\nRise less give car population simply. Require western purpose term remember. Paper well together like."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
