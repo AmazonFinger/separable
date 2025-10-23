@@ -1,0 +1,25 @@
+{
+    "name": "John Gibbs",
+    "age": 62,
+    "address": {
+        "street": "Esparza Port",
+        "city": "Lindaland",
+        "state": "Missouri",
+        "zip": "57969"
+    },
+    "contact": {
+        "phone": "4507004634",
+        "servicePhone": "800305597"
+    },
+    "birthday": "1963-09-02",
+    "ip": "76.3.197.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Food hospital indeed. Decision easy some enjoy threat long toward. The paper according fund.",
+        "bio": "Its manage song two relationship him truth. Finish hit skin front information. Raise anyone where someone gun kitchen.\nFive benefit outside. Television at bank happy environmental."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
