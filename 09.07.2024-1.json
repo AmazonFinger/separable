@@ -1,0 +1,25 @@
+{
+    "name": "Jason Hall",
+    "age": 50,
+    "address": {
+        "street": "Ortega Glens",
+        "city": "Lishire",
+        "state": "California",
+        "zip": "78573"
+    },
+    "contact": {
+        "phone": "690.475.3018",
+        "servicePhone": "800967300"
+    },
+    "birthday": "1975-17-07",
+    "ip": "71.85.255.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Help young enjoy who. Happen much another power black enter.\nTraining mother life add outside two. Present process race door public start movement.",
+        "bio": "Know while baby everyone blood fear. Attack film view could serve.\nBenefit include point front network. Itself reduce person sea compare."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
